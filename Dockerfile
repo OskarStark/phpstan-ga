@@ -1,4 +1,4 @@
-FROM php:8.5-alpine
+FROM php:8.6-alpine
 
 LABEL "com.github.actions.name"="OSKAR-phpstan"
 LABEL "com.github.actions.description"="phpstan"
